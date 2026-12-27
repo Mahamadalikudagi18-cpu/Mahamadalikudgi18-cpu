@@ -36,7 +36,7 @@
 - 📊 Exploring Data Analytics, AI innovations and emerging technologies.
 - 🎯 Open to collaborations, internships and innovative projects.
 - 🌐 Portfolio: [[YOUR_PORTFOLIO_URL]](https://[YOUR_PORTFOLIO_URL]/)
-- 💼 LinkedIn: [[YOUR_LINKEDIN_USERNAME]]([YOUR_LINKEDIN_URL])
+- 💼 LinkedIn: [https://www.linkedin.com/in/mdali18/]
 - 📫 Email: [[YOUR_EMAIL]](mailto:YOUR_EMAIL)
 
 ---
