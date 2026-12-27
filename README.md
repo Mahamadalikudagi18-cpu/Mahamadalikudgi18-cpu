@@ -37,7 +37,7 @@
 - 🎯 Open to collaborations, internships and innovative projects.
 - 🌐 Portfolio: [[YOUR_PORTFOLIO_URL]](https://[YOUR_PORTFOLIO_URL]/)
 - 💼 LinkedIn: [https://www.linkedin.com/in/mdali18/]
-- 📫 Email: [[YOUR_EMAIL]](mailto:YOUR_EMAIL)
+- 📫 Email: mahamadalikudagi@gmail.com
 
 ---
 
@@ -71,8 +71,7 @@
 
 | Project                   | Description                                                          | Tech Stack            | Link                                                |
 | ------------------------- | -------------------------------------------------------------------- | --------------------- | --------------------------------------------------- |
-| **Add your project name** | Add a short description of what you built and the problem it solves. | Add technologies used | [Repository](https://github.com/mahamadalikudagi18) |
-| **Add another project**   | Add a short description of your work and its key features.           | Add technologies used | [Repository](https://github.com/mahamadalikudagi18) |
+| **Hi** | Add a short description of what you built and the problem it solves. | Add technologies used | [Repository](https://github.com/mahamadalikudagi18) |
 
 ---
 
